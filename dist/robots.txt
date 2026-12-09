@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ahmed-cooling-jeddah.yummypine131072.chatgpt.site/sitemap.xml
